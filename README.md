@@ -43,13 +43,13 @@ We highly recommend referring to the documentation to get the most out of SplatN
 
 ## Installation
 
-**SplatNet 3 Scraper** is currently under active development but is currently available on PyPI. It can be installed using pip:
+**SplatNet 3 Scraper** is available on PyPI. The latest release is `v2.0.3`, from 2026-04-06. It can be installed using pip:
 
 ```bash
 pip install splatnet3_scraper
 ```
 
-Note that the current versions of **SplatNet 3 Scraper** are currently `v0.x.y`, which means that the API is not guaranteed to be stable and may change at any moment. As such, it is highly recommended that you pin the version of **SplatNet 3 Scraper** that you are using until the API is stabilized with the release of `v1.0.0`.
+It is recommended that you pin the version of **SplatNet 3 Scraper** that you are using.
 
 ## Usage
 
@@ -58,8 +58,6 @@ There are three ways to use **SplatNet 3 Scraper**. The first is to use the `scr
 ### Using the `scraper` module
 
 The `scraper` module is by far the easiest way to get data from the SplatNet 3 API and the module that is recommended for most users, especially those who are not highly experienced with Python. The `scraper` module provides multiple functions that can be used to retrieve commonly requested data from the SplatNet 3 API. The `scraper` module is designed to be used by users who are not highly experienced with Python or users who do not need to have full control over the scraping process.
-
-This module is currently under active development and is not yet complete. Please check back later for more functions.
 
 ### Using the `query` module
 
